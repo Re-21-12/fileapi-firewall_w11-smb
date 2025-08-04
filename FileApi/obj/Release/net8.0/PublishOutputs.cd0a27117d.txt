@@ -1,0 +1,12 @@
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\FileApi.exe
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\web.config
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\FileApi.dll
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\FileApi.deps.json
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\FileApi.runtimeconfig.json
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\FileApi.pdb
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\Microsoft.OpenApi.dll
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Proyectos_Personales\FileApi\FileApi\FileApi\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
